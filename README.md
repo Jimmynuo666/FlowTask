@@ -4,6 +4,8 @@
 
 **当前版本：v1.2.3**
 
+**官网：** <https://jimmynuo666.github.io/FlowTask/> · **隐私政策：** <https://jimmynuo666.github.io/FlowTask/privacy.html> · **帮助与支持：** <https://jimmynuo666.github.io/FlowTask/support.html>
+
 > 本仓库仅提供发布包、截图和使用说明，不包含源代码。
 
 ## 下载
@@ -57,4 +59,4 @@
 
 ## 隐私说明
 
-本程序不收集、不上传个人数据。自动更新仅在配置了更新源时读取清单并下载安装包；查看进程、硬件和性能数据都在本机完成。
+本程序不收集、不上传个人数据。自动更新仅在配置了更新源时读取清单并下载安装包；查看进程、硬件和性能数据都在本机完成。完整说明请查看 [隐私政策](https://jimmynuo666.github.io/FlowTask/privacy.html)。
